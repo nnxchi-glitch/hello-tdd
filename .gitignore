@@ -1,0 +1,48 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Log files
+*.log
+*.logs
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.settings/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+*.swp
+*~
+.toolstarget/
+
+# OS
+.DS_Store
+.localized
+.project
+.settings
+.vs/
+Thumbs.db
+Desktop.ini
